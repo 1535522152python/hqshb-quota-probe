@@ -34,6 +34,20 @@
 两条时间什么意思：轮询间隔 15 秒，变化的真实发生时间一定在
 「上次轮询正常」→「本次观测到新值」这个区间内。
 
+## ⚠️ 网络限制（重要）
+
+`app.hqshb.cn` 解析到 `103.45.134.130`（武汉，AS151263），**中国大陆境外访问 443/80 全部 TCP 超时**
+（2026-12-28 用 check-host.net 从欧洲/北美/香港多个节点实测；GitHub Actions 美国 runner
+实测登录请求 20 秒超时）。因此 GitHub Actions 免费 runner **无法直连** 该站，工作流已手动停用
+（`gh workflow disable quota-probe`）。
+
+需要一个**中国大陆境内**的执行点才能长期跑，可选：
+
+1. 国内云服务器 / 轻量应用服务器（已有最省事）：`probe.py` 用 systemd 常驻或 cron 每 5 分钟，结果回传本仓库；
+2. 腾讯云 SCF / 阿里云函数计算 FC：单次执行的探测函数 + 定时触发器（1~5 分钟一次），免费额度足够；
+3. 国内 CI 定时任务（CNB / 云效 / Gitee Go 等，需对应账号）；
+4. 或者给 GitHub Actions 配一个国内出口的 HTTP 代理（`HTTPS_PROXY`）。
+
 ## 安全
 
 - 账号密码保存在仓库 **Actions Secrets**（`HQ_USERNAME` / `HQ_PASSWORD`），不在代码里。
