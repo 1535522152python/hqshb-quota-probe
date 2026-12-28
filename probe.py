@@ -582,6 +582,66 @@ def _changes_brief(changes: list[dict]) -> str:
 # --------------------------------------------------------------------------- #
 # 主流程
 # --------------------------------------------------------------------------- #
+def new_state() -> dict:
+    return {
+        "version": 1,
+        "created_at_utc": iso_utc(now_utc()),
+        "last_poll_utc": None,
+        "last_poll_bj": None,
+        "tasks": {},
+        "events_total": 0,
+        "coverage": {},
+        "runs_total": 0,
+    }
+
+
+def apply_snapshot(state: dict, snap: dict, count_run: bool = True) -> dict | None:
+    """把一次快照并入 state（更新 tasks / last_poll / coverage），返回变化事件或 None。
+
+    事件里的 prev_poll_utc 是「上一次仍为旧值」的时刻，observed_at_utc 是
+    「本次观测到新值」的时刻，两者构成变化发生的时间区间。
+    """
+    cur_tasks = snap["tasks"]
+    prev_tasks = state.get("tasks") or {}
+    has_baseline = bool(prev_tasks) or state.get("last_poll_utc") is not None
+
+    event = None
+    if has_baseline:
+        changes, signals = diff_snapshots(prev_tasks, cur_tasks)
+        if changes:
+            prev_utc = state.get("last_poll_utc")
+            prev_dt = parse_iso(prev_utc or "")
+            ev_dt = parse_iso(snap["observed_at_utc"])
+            gap = (ev_dt - prev_dt).total_seconds() if (prev_dt and ev_dt) else None
+            event = {
+                "seq": int(state.get("events_total", 0)) + 1,
+                "observed_at_utc": snap["observed_at_utc"],
+                "observed_at_bj": snap["observed_at_bj"],
+                "server_date_utc": snap.get("server_date_utc"),
+                "prev_poll_utc": prev_utc,
+                "prev_poll_bj": state.get("last_poll_bj"),
+                "since_prev_poll_s": round(gap, 2) if gap is not None else None,
+                "signals": signals,
+                "changes": changes,
+            }
+            if prev_utc is None:
+                event["baseline"] = True
+            state["events_total"] = event["seq"]
+
+    state["tasks"] = cur_tasks
+    state["last_poll_utc"] = snap["observed_at_utc"]
+    state["last_poll_bj"] = snap["observed_at_bj"]
+    day = iso_bj(parse_iso(snap["observed_at_utc"]))[:10] if snap.get("observed_at_utc") else date_bj(now_utc())
+    cov = state.setdefault("coverage", {}).setdefault(day, {"polls": 0, "runs": 0})
+    cov["polls"] = cov.get("polls", 0) + 1
+    if count_run:
+        cov["runs"] = cov.get("runs", 0) + 1
+    if not cov.get("first_bj"):
+        cov["first_bj"] = snap["observed_at_bj"]
+    cov["last_bj"] = snap["observed_at_bj"]
+    return event
+
+
 def run(args) -> int:
     username = args.username or os.environ.get("HQ_USERNAME") or ""
     password = args.password or os.environ.get("HQ_PASSWORD") or ""
@@ -597,16 +657,7 @@ def run(args) -> int:
 
     state = load_json(state_path, None)
     if not isinstance(state, dict):
-        state = {
-            "version": 1,
-            "created_at_utc": iso_utc(now_utc()),
-            "last_poll_utc": None,
-            "last_poll_bj": None,
-            "tasks": {},
-            "events_total": 0,
-            "coverage": {},
-            "runs_total": 0,
-        }
+        state = new_state()
 
     api = Api(args.origin, username, password, debug=args.debug)
     try:
@@ -627,57 +678,20 @@ def run(args) -> int:
         t_poll = now_utc()
         try:
             snap = fetch_snapshot(api)
-            cur_tasks = snap["tasks"]
-
-            prev_tasks = state.get("tasks") or {}
-            has_baseline = bool(prev_tasks) or state.get("last_poll_utc") is not None
-
-            if has_baseline:
-                changes, signals = diff_snapshots(prev_tasks, cur_tasks)
-                if changes:
-                    prev_utc = state.get("last_poll_utc")
-                    prev_dt = parse_iso(prev_utc or "")
-                    ev_dt = parse_iso(snap["observed_at_utc"])
-                    gap = (ev_dt - prev_dt).total_seconds() if (prev_dt and ev_dt) else None
-                    ev = {
-                        "seq": int(state.get("events_total", 0)) + 1,
-                        "observed_at_utc": snap["observed_at_utc"],
-                        "observed_at_bj": snap["observed_at_bj"],
-                        "server_date_utc": snap.get("server_date_utc"),
-                        "prev_poll_utc": prev_utc,
-                        "prev_poll_bj": state.get("last_poll_bj"),
-                        "since_prev_poll_s": round(gap, 2) if gap is not None else None,
-                        "signals": signals,
-                        "changes": changes,
-                    }
-                    if prev_utc is None:
-                        ev["baseline"] = True
-                    append_jsonl(events_path, ev)
-                    state["events_total"] = ev["seq"]
-                    changes_logged += 1
-                    print(
-                        f"[{snap['observed_at_bj']} 北京] 变化 ({'+'.join(signals) or 'diff'}): "
-                        + _changes_brief(changes),
-                        flush=True,
-                    )
-
-            # 更新状态
-            first_poll_of_run = polls == 0
-            state["tasks"] = cur_tasks
-            state["last_poll_utc"] = snap["observed_at_utc"]
-            state["last_poll_bj"] = snap["observed_at_bj"]
-            day = date_bj(t_poll)
-            cov = state.setdefault("coverage", {}).setdefault(day, {"polls": 0, "runs": 0})
-            cov["polls"] = cov.get("polls", 0) + 1
-            if first_poll_of_run:
-                cov["runs"] = cov.get("runs", 0) + 1
-            if not cov.get("first_bj"):
-                cov["first_bj"] = snap["observed_at_bj"]
-            cov["last_bj"] = snap["observed_at_bj"]
+            ev = apply_snapshot(state, snap, count_run=(polls == 0))
+            if ev is not None:
+                append_jsonl(events_path, ev)
+                changes_logged += 1
+                print(
+                    f"[{snap['observed_at_bj']} 北京] 变化 ({'+'.join(ev['signals']) or 'diff'}): "
+                    + _changes_brief(ev["changes"]),
+                    flush=True,
+                )
             polls += 1
             if args.verbose:
                 st = ",".join(
-                    f"{tid}:{t['task'].get('status')}" for tid, t in sorted(cur_tasks.items(), key=lambda kv: int(kv[0]))
+                    f"{tid}:{t['task'].get('status')}"
+                    for tid, t in sorted(snap["tasks"].items(), key=lambda kv: int(kv[0]))
                 )
                 print(f"[{snap['observed_at_bj']} 北京] poll#{polls} {st}", flush=True)
         except ApiError as e:
