@@ -1,0 +1,213 @@
+{
+ "version": 1,
+ "created_at_utc": "2026-12-28T14:48:22.991Z",
+ "last_poll_utc": "2026-12-28T14:48:19.073Z",
+ "last_poll_bj": "2026-12-28 22:48:19",
+ "tasks": {
+  "21": {
+   "task": {
+    "id": 21,
+    "name": "【微信】短剧会员（每日重复做单）",
+    "status": "PAUSED",
+    "taskKind": "SINGLE",
+    "frequency": "UNLIMITED",
+    "completedCount": 251567,
+    "targetCount": 262441,
+    "deadline": null,
+    "autoClaim": false,
+    "raw": {
+     "autoClaim": false,
+     "billOrder": false,
+     "category": "支付1，单设备可以支付50笔，不能云闪付支付",
+     "completedCount": 251567,
+     "cycleDays": null,
+     "deadline": null,
+     "descriptionImages": [
+      "/profile/task-description/04727b04c75042749e96320e50dcc4bf.png"
+     ],
+     "firstCustomerCent": 20,
+     "frequency": "UNLIMITED",
+     "id": 21,
+     "name": "【微信】短剧会员（每日重复做单）",
+     "orderLabel": "微信交易单号",
+     "participationIntervalDays": null,
+     "participationLimit": null,
+     "remark": "任务链接跳转微信付款，交易单号在我的账单里获取，回填账单上的交易单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
+     "remarkStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     },
+     "renewalCustomerCent": 0,
+     "resultMode": "API",
+     "sortOrder": 11,
+     "status": "PAUSED",
+     "targetCount": 262441,
+     "taskKind": "SINGLE",
+     "visitCountdown": true,
+     "visitNotice": "金豆荚提醒你：\n短剧会员本次需支付“1”\n次任务为普通支付单，没签约续费\n\n回传订单10分钟内到账\n有问题联系平台客服，恶意申诉将禁用平台账号",
+     "visitNoticeStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     }
+    }
+   },
+   "availability": {
+    "status": "PAUSED",
+    "limitMessage": "",
+    "autoClaim": false
+   },
+   "availability_raw": {
+    "autoClaim": false,
+    "limitMessage": "",
+    "status": "PAUSED"
+   }
+  },
+  "23": {
+   "task": {
+    "id": 23,
+    "name": "【京东】风行（首单需解约，每日一次）",
+    "status": "PAUSED",
+    "taskKind": "SINGLE",
+    "frequency": "DAILY",
+    "completedCount": 53354,
+    "targetCount": 53400,
+    "deadline": "2026-12-28T23:59:59",
+    "autoClaim": true,
+    "raw": {
+     "autoClaim": true,
+     "billOrder": true,
+     "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
+     "completedCount": 53354,
+     "cycleDays": null,
+     "deadline": "2026-12-28T23:59:59",
+     "descriptionImages": [
+      "/profile/task-description/054b0cbf4c5640fe942c2eef1a0cafd9.png"
+     ],
+     "firstCustomerCent": 30,
+     "frequency": "DAILY",
+     "id": 23,
+     "name": "【京东】风行（首单需解约，每日一次）",
+     "orderLabel": "京东订单编号",
+     "participationIntervalDays": null,
+     "participationLimit": null,
+     "remark": "任务链接跳转京东签约，支付完需要手动立即解约支付，回填账单上的订单编号。\n\n注意：\n每个设备一天只能做1单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
+     "remarkStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     },
+     "renewalCustomerCent": 0,
+     "resultMode": "API",
+     "sortOrder": 10,
+     "status": "PAUSED",
+     "targetCount": 53400,
+     "taskKind": "SINGLE",
+     "visitCountdown": true,
+     "visitNotice": "金豆荚提醒你：\n本次（京东）武汉风行需支付“0.1”\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n续费 没有佣金到账，解约路径在图文说明里\n\n回填订单编号反本金“本金+佣金”\n有问题联系平台客服",
+     "visitNoticeStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     }
+    }
+   },
+   "availability": {
+    "status": "PAUSED",
+    "limitMessage": "",
+    "autoClaim": true
+   },
+   "availability_raw": {
+    "autoClaim": true,
+    "limitMessage": "",
+    "status": "PAUSED"
+   }
+  },
+  "17": {
+   "task": {
+    "id": 17,
+    "name": "【支付宝】短剧会员（每日重复做单）",
+    "status": "PAUSED",
+    "taskKind": "SINGLE",
+    "frequency": "UNLIMITED",
+    "completedCount": 126581,
+    "targetCount": 128500,
+    "deadline": null,
+    "autoClaim": false,
+    "raw": {
+     "autoClaim": false,
+     "billOrder": false,
+     "category": "支付1，单设备可以支付10笔，12点刷新支付次数",
+     "completedCount": 126581,
+     "cycleDays": null,
+     "deadline": null,
+     "descriptionImages": [
+      "/profile/task-description/902410a3554c48abaae189ea2d39398e.png"
+     ],
+     "firstCustomerCent": 20,
+     "frequency": "UNLIMITED",
+     "id": 17,
+     "name": "【支付宝】短剧会员（每日重复做单）",
+     "orderLabel": "订单号",
+     "participationIntervalDays": null,
+     "participationLimit": null,
+     "remark": "任务链接跳转支付宝付款，订单号在我的账单里获取，回填账单上订单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
+     "remarkStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     },
+     "renewalCustomerCent": 0,
+     "resultMode": "API",
+     "sortOrder": 10,
+     "status": "PAUSED",
+     "targetCount": 128500,
+     "taskKind": "SINGLE",
+     "visitCountdown": true,
+     "visitNotice": "金豆荚提醒你：\n短剧会员本次需支付“1”\n次任务为普通支付单，没签约续费\n\n回传订单10分钟内到账\n有问题联系平台客服，恶意申诉将禁用平台账号",
+     "visitNoticeStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     }
+    }
+   },
+   "availability": {
+    "status": "PAUSED",
+    "limitMessage": "",
+    "autoClaim": false
+   },
+   "availability_raw": {
+    "autoClaim": false,
+    "limitMessage": "",
+    "status": "PAUSED"
+   }
+  }
+ },
+ "events_total": 0,
+ "coverage": {
+  "2026-12-28": {
+   "polls": 1,
+   "runs": 1,
+   "first_bj": "2026-12-28 22:48:19",
+   "last_bj": "2026-12-28 22:48:19"
+  }
+ },
+ "runs_total": 1,
+ "last_run": {
+  "run_id": "fc-fc",
+  "started_at_utc": "2026-12-28T14:48:22.991Z",
+  "ended_at_utc": "2026-12-28T14:48:22.991Z",
+  "polls": 1,
+  "changes": 0,
+  "errors": 0,
+  "last_error": null
+ }
+}
