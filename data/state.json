@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T06:21:39.213Z",
- "last_poll_bj": "2026-12-29 14:21:39",
+ "last_poll_utc": "2026-12-29T06:26:39.173Z",
+ "last_poll_bj": "2026-12-29 14:26:39",
  "tasks": {
   "23": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "DAILY",
-    "completedCount": 55295,
+    "completedCount": 55316,
     "targetCount": 55400,
     "deadline": "2026-12-29T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
-     "completedCount": 55295,
+     "completedCount": 55316,
      "cycleDays": null,
      "deadline": "2026-12-29T23:59:59",
      "descriptionImages": [
@@ -71,18 +71,18 @@
    "task": {
     "id": 21,
     "name": "【微信】短剧会员（每日重复做单）",
-    "status": "PAUSED",
+    "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 252900,
-    "targetCount": 262441,
+    "completedCount": 252935,
+    "targetCount": 282441,
     "deadline": null,
     "autoClaim": false,
     "raw": {
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 252900,
+     "completedCount": 252935,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -95,6 +95,7 @@
      "orderLabel": "微信交易单号",
      "participationIntervalDays": null,
      "participationLimit": null,
+     "participationState": "AVAILABLE",
      "remark": "任务链接跳转微信付款，交易单号在我的账单里获取，回填账单上的交易单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
      "remarkStyle": {
       "bold": true,
@@ -105,8 +106,8 @@
      "renewalCustomerCent": 0,
      "resultMode": "API",
      "sortOrder": 11,
-     "status": "PAUSED",
-     "targetCount": 262441,
+     "status": "ACTIVE",
+     "targetCount": 282441,
      "taskKind": "SINGLE",
      "visitCountdown": true,
      "visitNotice": "金豆荚提醒你：\n短剧会员本次需支付“1”\n次任务为普通支付单，没签约续费\n\n回传订单10分钟内到账\n有问题联系平台客服，恶意申诉将禁用平台账号",
@@ -119,14 +120,14 @@
     }
    },
    "availability": {
-    "status": "PAUSED",
+    "status": "ACTIVE",
     "limitMessage": "",
     "autoClaim": false
    },
    "availability_raw": {
     "autoClaim": false,
     "limitMessage": "",
-    "status": "PAUSED"
+    "status": "ACTIVE"
    }
   },
   "17": {
@@ -192,7 +193,7 @@
    }
   }
  },
- "events_total": 1,
+ "events_total": 2,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -201,19 +202,19 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 171,
-   "runs": 171,
+   "polls": 172,
+   "runs": 172,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 14:21:39"
+   "last_bj": "2026-12-29 14:26:39"
   }
  },
- "runs_total": 184,
+ "runs_total": 185,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T06:21:42.671Z",
-  "ended_at_utc": "2026-12-29T06:21:42.671Z",
+  "started_at_utc": "2026-12-29T06:26:42.566Z",
+  "ended_at_utc": "2026-12-29T06:26:42.566Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
