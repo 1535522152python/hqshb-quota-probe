@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T04:56:39.076Z",
- "last_poll_bj": "2026-12-29 12:56:39",
+ "last_poll_utc": "2026-12-29T05:01:39.004Z",
+ "last_poll_bj": "2026-12-29 13:01:39",
  "tasks": {
   "23": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "DAILY",
-    "completedCount": 54896,
+    "completedCount": 54925,
     "targetCount": 55400,
     "deadline": "2026-12-29T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
-     "completedCount": 54896,
+     "completedCount": 54925,
      "cycleDays": null,
      "deadline": "2026-12-29T23:59:59",
      "descriptionImages": [
@@ -74,7 +74,7 @@
     "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 252883,
+    "completedCount": 252897,
     "targetCount": 262441,
     "deadline": null,
     "autoClaim": false,
@@ -82,7 +82,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 252883,
+     "completedCount": 252897,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -201,17 +201,17 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 154,
-   "runs": 154,
+   "polls": 155,
+   "runs": 155,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 12:56:39"
+   "last_bj": "2026-12-29 13:01:39"
   }
  },
- "runs_total": 167,
+ "runs_total": 168,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T04:56:42.625Z",
-  "ended_at_utc": "2026-12-29T04:56:42.625Z",
+  "started_at_utc": "2026-12-29T05:01:42.543Z",
+  "ended_at_utc": "2026-12-29T05:01:42.543Z",
   "polls": 1,
   "changes": 0,
   "errors": 0,
