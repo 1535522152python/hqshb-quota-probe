@@ -1,72 +1,9 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T07:21:39.607Z",
- "last_poll_bj": "2026-12-29 15:21:39",
+ "last_poll_utc": "2026-12-29T07:26:39.246Z",
+ "last_poll_bj": "2026-12-29 15:26:39",
  "tasks": {
-  "23": {
-   "task": {
-    "id": 23,
-    "name": "【京东】风行（首单需解约，每日一次）",
-    "status": "ACTIVE",
-    "taskKind": "SINGLE",
-    "frequency": "DAILY",
-    "completedCount": 55395,
-    "targetCount": 55400,
-    "deadline": "2026-12-29T23:59:59",
-    "autoClaim": true,
-    "raw": {
-     "autoClaim": true,
-     "billOrder": true,
-     "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
-     "completedCount": 55395,
-     "cycleDays": null,
-     "deadline": "2026-12-29T23:59:59",
-     "descriptionImages": [
-      "/profile/task-description/054b0cbf4c5640fe942c2eef1a0cafd9.png"
-     ],
-     "firstCustomerCent": 30,
-     "frequency": "DAILY",
-     "id": 23,
-     "name": "【京东】风行（首单需解约，每日一次）",
-     "orderLabel": "京东订单编号",
-     "participationIntervalDays": null,
-     "participationLimit": null,
-     "participationState": "AVAILABLE",
-     "remark": "任务链接跳转京东签约，支付完需要手动立即解约支付，回填账单上的订单编号。\n\n注意：\n每个设备一天只能做1单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
-     "remarkStyle": {
-      "bold": true,
-      "color": "#334155",
-      "fontFamily": "sans",
-      "fontSize": 14
-     },
-     "renewalCustomerCent": 0,
-     "resultMode": "API",
-     "sortOrder": 11,
-     "status": "ACTIVE",
-     "targetCount": 55400,
-     "taskKind": "SINGLE",
-     "visitCountdown": true,
-     "visitNotice": "金豆荚提醒你：\n本次（京东）武汉风行需支付“0.1”\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n续费 没有佣金到账，解约路径在图文说明里\n\n回填订单编号反本金“本金+佣金”\n有问题联系平台客服",
-     "visitNoticeStyle": {
-      "bold": true,
-      "color": "#334155",
-      "fontFamily": "sans",
-      "fontSize": 14
-     }
-    }
-   },
-   "availability": {
-    "status": "ACTIVE",
-    "limitMessage": "",
-    "autoClaim": true
-   },
-   "availability_raw": {
-    "autoClaim": true,
-    "limitMessage": "",
-    "status": "ACTIVE"
-   }
-  },
   "21": {
    "task": {
     "id": 21,
@@ -74,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 254441,
+    "completedCount": 254589,
     "targetCount": 282441,
     "deadline": null,
     "autoClaim": false,
@@ -82,7 +19,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 254441,
+     "completedCount": 254589,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -128,6 +65,68 @@
     "autoClaim": false,
     "limitMessage": "",
     "status": "ACTIVE"
+   }
+  },
+  "23": {
+   "task": {
+    "id": 23,
+    "name": "【京东】风行（首单需解约，每日一次）",
+    "status": "PAUSED",
+    "taskKind": "SINGLE",
+    "frequency": "DAILY",
+    "completedCount": 55395,
+    "targetCount": 55400,
+    "deadline": "2026-12-29T23:59:59",
+    "autoClaim": true,
+    "raw": {
+     "autoClaim": true,
+     "billOrder": true,
+     "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
+     "completedCount": 55395,
+     "cycleDays": null,
+     "deadline": "2026-12-29T23:59:59",
+     "descriptionImages": [
+      "/profile/task-description/054b0cbf4c5640fe942c2eef1a0cafd9.png"
+     ],
+     "firstCustomerCent": 30,
+     "frequency": "DAILY",
+     "id": 23,
+     "name": "【京东】风行（首单需解约，每日一次）",
+     "orderLabel": "京东订单编号",
+     "participationIntervalDays": null,
+     "participationLimit": null,
+     "remark": "任务链接跳转京东签约，支付完需要手动立即解约支付，回填账单上的订单编号。\n\n注意：\n每个设备一天只能做1单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
+     "remarkStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     },
+     "renewalCustomerCent": 0,
+     "resultMode": "API",
+     "sortOrder": 10,
+     "status": "PAUSED",
+     "targetCount": 55400,
+     "taskKind": "SINGLE",
+     "visitCountdown": true,
+     "visitNotice": "金豆荚提醒你：\n本次（京东）武汉风行需支付“0.1”\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n支付完需手动要立即解约！！！\n续费 没有佣金到账，解约路径在图文说明里\n\n回填订单编号反本金“本金+佣金”\n有问题联系平台客服",
+     "visitNoticeStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     }
+    }
+   },
+   "availability": {
+    "status": "PAUSED",
+    "limitMessage": "",
+    "autoClaim": true
+   },
+   "availability_raw": {
+    "autoClaim": true,
+    "limitMessage": "",
+    "status": "PAUSED"
    }
   },
   "17": {
@@ -193,7 +192,7 @@
    }
   }
  },
- "events_total": 2,
+ "events_total": 3,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -202,19 +201,19 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 183,
-   "runs": 183,
+   "polls": 184,
+   "runs": 184,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 15:21:39"
+   "last_bj": "2026-12-29 15:26:39"
   }
  },
- "runs_total": 196,
+ "runs_total": 197,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T07:21:43.275Z",
-  "ended_at_utc": "2026-12-29T07:21:43.275Z",
+  "started_at_utc": "2026-12-29T07:26:42.669Z",
+  "ended_at_utc": "2026-12-29T07:26:42.669Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
