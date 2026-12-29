@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T11:01:39.050Z",
- "last_poll_bj": "2026-12-29 19:01:39",
+ "last_poll_utc": "2026-12-29T11:06:39.343Z",
+ "last_poll_bj": "2026-12-29 19:06:39",
  "tasks": {
   "21": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 256245,
+    "completedCount": 256250,
     "targetCount": 282441,
     "deadline": null,
     "autoClaim": false,
@@ -19,7 +19,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 256245,
+     "completedCount": 256250,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -200,17 +200,17 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 227,
-   "runs": 227,
+   "polls": 228,
+   "runs": 228,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 19:01:39"
+   "last_bj": "2026-12-29 19:06:39"
   }
  },
- "runs_total": 240,
+ "runs_total": 241,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T11:01:42.517Z",
-  "ended_at_utc": "2026-12-29T11:01:42.517Z",
+  "started_at_utc": "2026-12-29T11:06:42.963Z",
+  "ended_at_utc": "2026-12-29T11:06:42.963Z",
   "polls": 1,
   "changes": 0,
   "errors": 0,
