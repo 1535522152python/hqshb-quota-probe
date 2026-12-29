@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T17:56:40.109Z",
- "last_poll_bj": "2026-12-30 01:56:40",
+ "last_poll_utc": "2026-12-29T18:01:38.996Z",
+ "last_poll_bj": "2026-12-30 02:01:38",
  "tasks": {
   "21": {
    "task": {
@@ -206,17 +206,17 @@
    "last_bj": "2026-12-29 23:56:39"
   },
   "2026-12-30": {
-   "polls": 24,
-   "runs": 24,
+   "polls": 25,
+   "runs": 25,
    "first_bj": "2026-12-30 00:01:40",
-   "last_bj": "2026-12-30 01:56:40"
+   "last_bj": "2026-12-30 02:01:38"
   }
  },
- "runs_total": 323,
+ "runs_total": 324,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T17:56:43.587Z",
-  "ended_at_utc": "2026-12-29T17:56:43.587Z",
+  "started_at_utc": "2026-12-29T18:01:42.476Z",
+  "ended_at_utc": "2026-12-29T18:01:42.476Z",
   "polls": 1,
   "changes": 0,
   "errors": 0,
