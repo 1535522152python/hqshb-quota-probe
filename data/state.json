@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T04:41:39.869Z",
- "last_poll_bj": "2026-12-29 12:41:39",
+ "last_poll_utc": "2026-12-29T04:46:39.860Z",
+ "last_poll_bj": "2026-12-29 12:46:39",
  "tasks": {
   "23": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "DAILY",
-    "completedCount": 54804,
+    "completedCount": 54836,
     "targetCount": 55400,
     "deadline": "2026-12-29T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "支付\"0.1\"完成需要立即手动解约，流程在图文说明里，订单号自动同步",
-     "completedCount": 54804,
+     "completedCount": 54836,
      "cycleDays": null,
      "deadline": "2026-12-29T23:59:59",
      "descriptionImages": [
@@ -201,17 +201,17 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 152,
-   "runs": 152,
+   "polls": 153,
+   "runs": 153,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 12:41:39"
+   "last_bj": "2026-12-29 12:46:39"
   }
  },
- "runs_total": 165,
+ "runs_total": 166,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T04:41:43.433Z",
-  "ended_at_utc": "2026-12-29T04:41:43.433Z",
+  "started_at_utc": "2026-12-29T04:46:43.338Z",
+  "ended_at_utc": "2026-12-29T04:46:43.338Z",
   "polls": 1,
   "changes": 0,
   "errors": 0,
