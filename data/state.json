@@ -1,17 +1,17 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-29T07:46:39.206Z",
- "last_poll_bj": "2026-12-29 15:46:39",
+ "last_poll_utc": "2026-12-29T07:51:39.027Z",
+ "last_poll_bj": "2026-12-29 15:51:39",
  "tasks": {
   "21": {
    "task": {
     "id": 21,
     "name": "【微信】短剧会员（每日重复做单）",
-    "status": "ACTIVE",
+    "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 255146,
+    "completedCount": 255353,
     "targetCount": 282441,
     "deadline": null,
     "autoClaim": false,
@@ -19,7 +19,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 255146,
+     "completedCount": 255353,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -32,7 +32,6 @@
      "orderLabel": "微信交易单号",
      "participationIntervalDays": null,
      "participationLimit": null,
-     "participationState": "AVAILABLE",
      "remark": "任务链接跳转微信付款，交易单号在我的账单里获取，回填账单上的交易单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
      "remarkStyle": {
       "bold": true,
@@ -43,7 +42,7 @@
      "renewalCustomerCent": 0,
      "resultMode": "API",
      "sortOrder": 11,
-     "status": "ACTIVE",
+     "status": "PAUSED",
      "targetCount": 282441,
      "taskKind": "SINGLE",
      "visitCountdown": true,
@@ -57,14 +56,14 @@
     }
    },
    "availability": {
-    "status": "ACTIVE",
+    "status": "PAUSED",
     "limitMessage": "",
     "autoClaim": false
    },
    "availability_raw": {
     "autoClaim": false,
     "limitMessage": "",
-    "status": "ACTIVE"
+    "status": "PAUSED"
    }
   },
   "23": {
@@ -192,7 +191,7 @@
    }
   }
  },
- "events_total": 3,
+ "events_total": 4,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -201,19 +200,19 @@
    "last_bj": "2026-12-28 23:56:38"
   },
   "2026-12-29": {
-   "polls": 188,
-   "runs": 188,
+   "polls": 189,
+   "runs": 189,
    "first_bj": "2026-12-29 00:01:38",
-   "last_bj": "2026-12-29 15:46:39"
+   "last_bj": "2026-12-29 15:51:39"
   }
  },
- "runs_total": 201,
+ "runs_total": 202,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-29T07:46:42.698Z",
-  "ended_at_utc": "2026-12-29T07:46:42.698Z",
+  "started_at_utc": "2026-12-29T07:51:42.828Z",
+  "ended_at_utc": "2026-12-29T07:51:42.828Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
