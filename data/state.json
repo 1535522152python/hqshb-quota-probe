@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-31T06:31:39.248Z",
- "last_poll_bj": "2026-12-31 14:31:39",
+ "last_poll_utc": "2026-12-31T06:36:38.886Z",
+ "last_poll_bj": "2026-12-31 14:36:38",
  "tasks": {
   "21": {
    "task": {
@@ -197,7 +197,7 @@
     "status": "ACTIVE",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
-    "completedCount": 14709,
+    "completedCount": 14769,
     "targetCount": 16709,
     "deadline": "2026-12-31T23:59:59",
     "autoClaim": true,
@@ -205,7 +205,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
-     "completedCount": 14709,
+     "completedCount": 14769,
      "cycleDays": 7,
      "deadline": "2026-12-31T23:59:59",
      "descriptionImages": [
@@ -275,19 +275,19 @@
    "last_bj": "2026-12-30 23:56:40"
   },
   "2026-12-31": {
-   "polls": 174,
-   "runs": 174,
+   "polls": 175,
+   "runs": 175,
    "first_bj": "2026-12-31 00:01:39",
-   "last_bj": "2026-12-31 14:31:39"
+   "last_bj": "2026-12-31 14:36:38"
   }
  },
- "runs_total": 761,
+ "runs_total": 762,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-31T06:31:42.722Z",
-  "ended_at_utc": "2026-12-31T06:31:42.722Z",
+  "started_at_utc": "2026-12-31T06:36:42.337Z",
+  "ended_at_utc": "2026-12-31T06:36:42.337Z",
   "polls": 1,
-  "changes": 1,
+  "changes": 0,
   "errors": 0,
   "last_error": null
  }
