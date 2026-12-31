@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-31T06:26:38.967Z",
- "last_poll_bj": "2026-12-31 14:26:38",
+ "last_poll_utc": "2026-12-31T06:31:39.248Z",
+ "last_poll_bj": "2026-12-31 14:31:39",
  "tasks": {
   "21": {
    "task": {
@@ -189,9 +189,72 @@
     "limitMessage": "",
     "status": "PAUSED"
    }
+  },
+  "27": {
+   "task": {
+    "id": 27,
+    "name": "【抖音】华数（签约每周续费服务）",
+    "status": "ACTIVE",
+    "taskKind": "SUBSCRIPTION",
+    "frequency": "ONCE",
+    "completedCount": 14709,
+    "targetCount": 16709,
+    "deadline": "2026-12-31T23:59:59",
+    "autoClaim": true,
+    "raw": {
+     "autoClaim": true,
+     "billOrder": true,
+     "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
+     "completedCount": 14709,
+     "cycleDays": 7,
+     "deadline": "2026-12-31T23:59:59",
+     "descriptionImages": [
+      "/profile/task-description/c45f74571b3343deacea482b5dfc769f.png"
+     ],
+     "firstCustomerCent": 50,
+     "frequency": "ONCE",
+     "id": 27,
+     "name": "【抖音】华数（签约每周续费服务）",
+     "orderLabel": "抖音交易订单（仅限48小时内回填）",
+     "participationIntervalDays": null,
+     "participationLimit": null,
+     "participationState": "AVAILABLE",
+     "remark": "任务链接跳转抖音签约支付，订单号在抖音我的钱包，账单里获取。\n二次续费佣金自动到钱包里，无需回执续费订单号。\n\n注意：\n不要取消订阅，活动结束等待系统自动解约即可。\n不能出现恶意退款，否则将封禁平台账号。",
+     "remarkStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     },
+     "renewalCustomerCent": 50,
+     "resultMode": "API",
+     "sortOrder": 7,
+     "status": "ACTIVE",
+     "targetCount": 16709,
+     "taskKind": "SUBSCRIPTION",
+     "visitCountdown": true,
+     "visitNotice": "金豆荚提醒你：\n首次签约支付“1.1”\n7天续费自动付款“1.1”\n\n每周续费 平台自动反“本+佣”到钱包里面\n延迟10分钟到账，有问题联系平台客服",
+     "visitNoticeStyle": {
+      "bold": true,
+      "color": "#334155",
+      "fontFamily": "sans",
+      "fontSize": 14
+     }
+    }
+   },
+   "availability": {
+    "status": "ACTIVE",
+    "limitMessage": "",
+    "autoClaim": true
+   },
+   "availability_raw": {
+    "autoClaim": true,
+    "limitMessage": "",
+    "status": "ACTIVE"
+   }
   }
  },
- "events_total": 6,
+ "events_total": 7,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -212,19 +275,19 @@
    "last_bj": "2026-12-30 23:56:40"
   },
   "2026-12-31": {
-   "polls": 173,
-   "runs": 173,
+   "polls": 174,
+   "runs": 174,
    "first_bj": "2026-12-31 00:01:39",
-   "last_bj": "2026-12-31 14:26:38"
+   "last_bj": "2026-12-31 14:31:39"
   }
  },
- "runs_total": 760,
+ "runs_total": 761,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-31T06:26:42.448Z",
-  "ended_at_utc": "2026-12-31T06:26:42.448Z",
+  "started_at_utc": "2026-12-31T06:31:42.722Z",
+  "ended_at_utc": "2026-12-31T06:31:42.722Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
