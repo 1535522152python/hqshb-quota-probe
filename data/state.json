@@ -1,14 +1,14 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2026-12-31T15:56:39.635Z",
- "last_poll_bj": "2026-12-31 23:56:39",
+ "last_poll_utc": "2026-12-31T16:01:39.972Z",
+ "last_poll_bj": "2027-01-01 00:01:39",
  "tasks": {
   "27": {
    "task": {
     "id": 27,
     "name": "【抖音】华数（签约每周续费服务）",
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
     "completedCount": 15756,
@@ -32,7 +32,6 @@
      "orderLabel": "抖音交易订单（仅限48小时内回填）",
      "participationIntervalDays": null,
      "participationLimit": null,
-     "participationState": "AVAILABLE",
      "remark": "任务链接跳转抖音签约支付，订单号在抖音我的钱包，账单里获取。\n二次续费佣金自动到钱包里，无需回执续费订单号。\n\n注意：\n不要取消订阅，活动结束等待系统自动解约即可。\n不能出现恶意退款，否则将封禁平台账号。",
      "remarkStyle": {
       "bold": true,
@@ -43,7 +42,7 @@
      "renewalCustomerCent": 50,
      "resultMode": "API",
      "sortOrder": 12,
-     "status": "ACTIVE",
+     "status": "EXPIRED",
      "targetCount": 16709,
      "taskKind": "SUBSCRIPTION",
      "visitCountdown": true,
@@ -57,14 +56,14 @@
     }
    },
    "availability": {
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "limitMessage": "",
     "autoClaim": true
    },
    "availability_raw": {
     "autoClaim": true,
     "limitMessage": "",
-    "status": "ACTIVE"
+    "status": "EXPIRED"
    }
   },
   "21": {
@@ -254,7 +253,7 @@
    }
   }
  },
- "events_total": 8,
+ "events_total": 9,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -279,15 +278,21 @@
    "runs": 287,
    "first_bj": "2026-12-31 00:01:39",
    "last_bj": "2026-12-31 23:56:39"
+  },
+  "2027-01-01": {
+   "polls": 1,
+   "runs": 1,
+   "first_bj": "2027-01-01 00:01:39",
+   "last_bj": "2027-01-01 00:01:39"
   }
  },
- "runs_total": 874,
+ "runs_total": 875,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2026-12-31T15:56:43.701Z",
-  "ended_at_utc": "2026-12-31T15:56:43.701Z",
+  "started_at_utc": "2026-12-31T16:01:43.561Z",
+  "ended_at_utc": "2026-12-31T16:01:43.561Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
