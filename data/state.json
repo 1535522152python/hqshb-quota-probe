@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2027-01-01T05:46:40.000Z",
- "last_poll_bj": "2027-01-01 13:46:40",
+ "last_poll_utc": "2027-01-01T05:51:39.320Z",
+ "last_poll_bj": "2027-01-01 13:51:39",
  "tasks": {
   "27": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
-    "completedCount": 15895,
+    "completedCount": 15911,
     "targetCount": 18800,
     "deadline": "2027-01-01T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
-     "completedCount": 15895,
+     "completedCount": 15911,
      "cycleDays": 7,
      "deadline": "2027-01-01T23:59:59",
      "descriptionImages": [
@@ -71,11 +71,11 @@
    "task": {
     "id": 21,
     "name": "【微信】短剧会员（每日重复做单）",
-    "status": "PAUSED",
+    "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
     "completedCount": 266634,
-    "targetCount": 262000,
+    "targetCount": 276634,
     "deadline": null,
     "autoClaim": false,
     "raw": {
@@ -95,6 +95,7 @@
      "orderLabel": "微信交易单号",
      "participationIntervalDays": null,
      "participationLimit": null,
+     "participationState": "AVAILABLE",
      "remark": "任务链接跳转微信付款，交易单号在我的账单里获取，回填账单上的交易单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
      "remarkStyle": {
       "bold": true,
@@ -105,8 +106,8 @@
      "renewalCustomerCent": 0,
      "resultMode": "API",
      "sortOrder": 11,
-     "status": "PAUSED",
-     "targetCount": 262000,
+     "status": "ACTIVE",
+     "targetCount": 276634,
      "taskKind": "SINGLE",
      "visitCountdown": true,
      "visitNotice": "金豆荚提醒你：\n短剧会员本次需支付“1”\n次任务为普通支付单，没签约续费\n\n回传订单10分钟内到账\n有问题联系平台客服，恶意申诉将禁用平台账号",
@@ -119,14 +120,14 @@
     }
    },
    "availability": {
-    "status": "PAUSED",
+    "status": "ACTIVE",
     "limitMessage": "",
     "autoClaim": false
    },
    "availability_raw": {
     "autoClaim": false,
     "limitMessage": "",
-    "status": "PAUSED"
+    "status": "ACTIVE"
    }
   },
   "23": {
@@ -254,7 +255,7 @@
    }
   }
  },
- "events_total": 10,
+ "events_total": 11,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -281,19 +282,19 @@
    "last_bj": "2026-12-31 23:56:39"
   },
   "2027-01-01": {
-   "polls": 166,
-   "runs": 166,
+   "polls": 167,
+   "runs": 167,
    "first_bj": "2027-01-01 00:01:39",
-   "last_bj": "2027-01-01 13:46:40"
+   "last_bj": "2027-01-01 13:51:39"
   }
  },
- "runs_total": 1040,
+ "runs_total": 1041,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2027-01-01T05:46:43.456Z",
-  "ended_at_utc": "2027-01-01T05:46:43.456Z",
+  "started_at_utc": "2027-01-01T05:51:42.950Z",
+  "ended_at_utc": "2027-01-01T05:51:42.950Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
