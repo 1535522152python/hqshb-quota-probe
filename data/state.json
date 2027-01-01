@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2027-01-01T07:36:40.077Z",
- "last_poll_bj": "2027-01-01 15:36:40",
+ "last_poll_utc": "2027-01-01T07:41:39.881Z",
+ "last_poll_bj": "2027-01-01 15:41:39",
  "tasks": {
   "27": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
-    "completedCount": 16054,
+    "completedCount": 16058,
     "targetCount": 18800,
     "deadline": "2027-01-01T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
-     "completedCount": 16054,
+     "completedCount": 16058,
      "cycleDays": 7,
      "deadline": "2027-01-01T23:59:59",
      "descriptionImages": [
@@ -71,10 +71,10 @@
    "task": {
     "id": 21,
     "name": "【微信】短剧会员（每日重复做单）",
-    "status": "ACTIVE",
+    "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 272498,
+    "completedCount": 272823,
     "targetCount": 276634,
     "deadline": null,
     "autoClaim": false,
@@ -82,7 +82,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付10笔，不能云闪付支付",
-     "completedCount": 272498,
+     "completedCount": 272823,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -95,7 +95,6 @@
      "orderLabel": "微信交易单号",
      "participationIntervalDays": null,
      "participationLimit": null,
-     "participationState": "AVAILABLE",
      "remark": "任务链接跳转微信付款，交易单号在我的账单里获取，回填账单上的交易单号。\n\n注意：\n每个设备一天只能做10单，12点会刷新次数\n有问题可以联系平台客服，恶意退款 平台账号将停用",
      "remarkStyle": {
       "bold": true,
@@ -106,7 +105,7 @@
      "renewalCustomerCent": 0,
      "resultMode": "API",
      "sortOrder": 11,
-     "status": "ACTIVE",
+     "status": "PAUSED",
      "targetCount": 276634,
      "taskKind": "SINGLE",
      "visitCountdown": true,
@@ -120,14 +119,14 @@
     }
    },
    "availability": {
-    "status": "ACTIVE",
+    "status": "PAUSED",
     "limitMessage": "",
     "autoClaim": false
    },
    "availability_raw": {
     "autoClaim": false,
     "limitMessage": "",
-    "status": "ACTIVE"
+    "status": "PAUSED"
    }
   },
   "23": {
@@ -199,7 +198,7 @@
     "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 126671,
+    "completedCount": 126704,
     "targetCount": 128500,
     "deadline": null,
     "autoClaim": false,
@@ -207,7 +206,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付10笔，12点刷新支付次数",
-     "completedCount": 126671,
+     "completedCount": 126704,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -255,7 +254,7 @@
    }
   }
  },
- "events_total": 14,
+ "events_total": 15,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -282,19 +281,19 @@
    "last_bj": "2026-12-31 23:56:39"
   },
   "2027-01-01": {
-   "polls": 188,
-   "runs": 188,
+   "polls": 189,
+   "runs": 189,
    "first_bj": "2027-01-01 00:01:39",
-   "last_bj": "2027-01-01 15:36:40"
+   "last_bj": "2027-01-01 15:41:39"
   }
  },
- "runs_total": 1062,
+ "runs_total": 1063,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2027-01-01T07:36:43.598Z",
-  "ended_at_utc": "2027-01-01T07:36:43.598Z",
+  "started_at_utc": "2027-01-01T07:41:43.527Z",
+  "ended_at_utc": "2027-01-01T07:41:43.527Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
