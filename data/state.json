@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2027-01-01T06:51:39.426Z",
- "last_poll_bj": "2027-01-01 14:51:39",
+ "last_poll_utc": "2027-01-01T06:56:39.028Z",
+ "last_poll_bj": "2027-01-01 14:56:39",
  "tasks": {
   "27": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
-    "completedCount": 16001,
+    "completedCount": 16007,
     "targetCount": 18800,
     "deadline": "2027-01-01T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
-     "completedCount": 16001,
+     "completedCount": 16007,
      "cycleDays": 7,
      "deadline": "2027-01-01T23:59:59",
      "descriptionImages": [
@@ -74,15 +74,15 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 268388,
+    "completedCount": 269315,
     "targetCount": 276634,
     "deadline": null,
     "autoClaim": false,
     "raw": {
      "autoClaim": false,
      "billOrder": false,
-     "category": "支付1，单设备可以支付50笔，不能云闪付支付",
-     "completedCount": 268388,
+     "category": "支付1，单设备可以支付10笔，不能云闪付支付",
+     "completedCount": 269315,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -255,7 +255,7 @@
    }
   }
  },
- "events_total": 13,
+ "events_total": 14,
  "coverage": {
   "2026-12-28": {
    "polls": 13,
@@ -282,19 +282,19 @@
    "last_bj": "2026-12-31 23:56:39"
   },
   "2027-01-01": {
-   "polls": 179,
-   "runs": 179,
+   "polls": 180,
+   "runs": 180,
    "first_bj": "2027-01-01 00:01:39",
-   "last_bj": "2027-01-01 14:51:39"
+   "last_bj": "2027-01-01 14:56:39"
   }
  },
- "runs_total": 1053,
+ "runs_total": 1054,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2027-01-01T06:51:42.965Z",
-  "ended_at_utc": "2027-01-01T06:51:42.965Z",
+  "started_at_utc": "2027-01-01T06:56:42.652Z",
+  "ended_at_utc": "2027-01-01T06:56:42.652Z",
   "polls": 1,
-  "changes": 0,
+  "changes": 1,
   "errors": 0,
   "last_error": null
  }
