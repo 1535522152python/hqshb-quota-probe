@@ -1,8 +1,8 @@
 {
  "version": 1,
  "created_at_utc": "2026-12-28T14:48:22.991Z",
- "last_poll_utc": "2027-01-01T07:31:39.447Z",
- "last_poll_bj": "2027-01-01 15:31:39",
+ "last_poll_utc": "2027-01-01T07:36:40.077Z",
+ "last_poll_bj": "2027-01-01 15:36:40",
  "tasks": {
   "27": {
    "task": {
@@ -11,7 +11,7 @@
     "status": "ACTIVE",
     "taskKind": "SUBSCRIPTION",
     "frequency": "ONCE",
-    "completedCount": 16051,
+    "completedCount": 16054,
     "targetCount": 18800,
     "deadline": "2027-01-01T23:59:59",
     "autoClaim": true,
@@ -19,7 +19,7 @@
      "autoClaim": true,
      "billOrder": true,
      "category": "首次签约支付1.1，自动续费1.1，首单回填绑定 续费自动到账",
-     "completedCount": 16051,
+     "completedCount": 16054,
      "cycleDays": 7,
      "deadline": "2027-01-01T23:59:59",
      "descriptionImages": [
@@ -74,7 +74,7 @@
     "status": "ACTIVE",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 272246,
+    "completedCount": 272498,
     "targetCount": 276634,
     "deadline": null,
     "autoClaim": false,
@@ -82,7 +82,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付10笔，不能云闪付支付",
-     "completedCount": 272246,
+     "completedCount": 272498,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -199,7 +199,7 @@
     "status": "PAUSED",
     "taskKind": "SINGLE",
     "frequency": "UNLIMITED",
-    "completedCount": 126667,
+    "completedCount": 126671,
     "targetCount": 128500,
     "deadline": null,
     "autoClaim": false,
@@ -207,7 +207,7 @@
      "autoClaim": false,
      "billOrder": false,
      "category": "支付1，单设备可以支付10笔，12点刷新支付次数",
-     "completedCount": 126667,
+     "completedCount": 126671,
      "cycleDays": null,
      "deadline": null,
      "descriptionImages": [
@@ -282,17 +282,17 @@
    "last_bj": "2026-12-31 23:56:39"
   },
   "2027-01-01": {
-   "polls": 187,
-   "runs": 187,
+   "polls": 188,
+   "runs": 188,
    "first_bj": "2027-01-01 00:01:39",
-   "last_bj": "2027-01-01 15:31:39"
+   "last_bj": "2027-01-01 15:36:40"
   }
  },
- "runs_total": 1061,
+ "runs_total": 1062,
  "last_run": {
   "run_id": "fc-hqshb-probe",
-  "started_at_utc": "2027-01-01T07:31:43.328Z",
-  "ended_at_utc": "2027-01-01T07:31:43.328Z",
+  "started_at_utc": "2027-01-01T07:36:43.598Z",
+  "ended_at_utc": "2027-01-01T07:36:43.598Z",
   "polls": 1,
   "changes": 0,
   "errors": 0,
